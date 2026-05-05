@@ -1,0 +1,40 @@
+{
+  "name": "@kumiko/typewriter",
+  "version": "0.1.0",
+  "description": "A typewriter animation web component with token syntax highlighting",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./typeStyle.css": "./dist/typewriter.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  },
+  "keywords": [
+    "typewriter",
+    "animation",
+    "web-components",
+    "vue",
+    "gsap"
+  ],
+  "author": "OmaeKumiko529 <xisiyao0529@gmail.com> (https://github.com/FishMoies)",
+  "license": "MIT",
+  "peerDependencies": {
+    "gsap": "^3.0.0",
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "vite": "^8.0.10",
+    "vue": "^3.5.0"
+  }
+}
