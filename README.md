@@ -52,7 +52,7 @@ npm install vue gsap
 
 ## 使用方式
 
-### 效果一 — 内嵌 JSON 使用 `<type-writer>`
+### 效果一 内嵌 JSON 使用 `<type-writer>`
 
 最简单的使用方式：在页面中放入 `<type-writer>` 标签，并嵌入一个 JSON 脚本块。
 
@@ -79,7 +79,7 @@ npm install vue gsap
 - **多行**：`[[{...}], [{...}]]` — 每个内层数组为一行。  
   若启用 `loop`，上一行打字完毕后会被删除再打出下一行；最后一行结束后从头循环。
 
-### 效果二 — 使用 `typeStyle.css` 自定义样式
+### 效果二 使用 `typeStyle.css` 自定义样式
 
 本包附带一个样式表（`@kumiko/typewriter/typeStyle.css`），通过 `data-type` 属性定位 token，**所有规则限定在 `<type-writer>` 作用域内**。
 
@@ -98,7 +98,7 @@ type-writer [data-type="comment"]   { color: #78909c; font-style: italic; }
 
 你可以在自己的 CSS 中随意**覆盖或扩展**这些样式。因为所有规则都用 `type-writer` 选择器限定，不会泄漏到页面其他部分。
 
-### 效果三 — 可配置属性
+### 效果三 可配置属性
 
 动画的每个方面都可以通过在 `<type-writer>` 上直接写 HTML 属性来控制：
 

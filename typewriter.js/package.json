@@ -17,7 +17,9 @@
   ],
   "scripts": {
     "dev": "vite build --watch",
-    "build": "vite build"
+    "build": "vite build",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "keywords": [
     "typewriter",
@@ -29,12 +31,15 @@
   "author": "OmaeKumiko529 <xisiyao0529@gmail.com> (https://github.com/FishMoies)",
   "license": "MIT",
   "peerDependencies": {
-    "gsap": "^3.0.0",
+    "gsap": "^3.15.0",
     "vue": "^3.0.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.0",
+    "@vue/test-utils": "^2.4.10",
+    "jsdom": "^29.1.1",
     "vite": "^8.0.10",
+    "vitest": "^4.1.5",
     "vue": "^3.5.0"
   }
 }
